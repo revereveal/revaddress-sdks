@@ -17,8 +17,8 @@ USPS v3 is one delivery problem with four distinct lanes:
 
 | Need | Best lane |
 |---|---|
-| Direct Python integration | [`revereveal/usps-v3`](https://github.com/revereveal/usps-v3) |
-| Direct Node / TypeScript integration | [`revereveal/usps-v3-node`](https://github.com/revereveal/usps-v3-node) |
+| Direct Python integration | [`revaddress-sdks/packages/python`](https://github.com/revereveal/revaddress-sdks/tree/main/packages/python) |
+| Direct Node / TypeScript integration | [`revaddress-sdks/packages/node`](https://github.com/revereveal/revaddress-sdks/tree/main/packages/node) |
 | Direct PHP integration | [`revereveal/usps-v3-php`](https://github.com/revereveal/usps-v3-php) |
 | Managed OAuth, BYOK orchestration, and hosted developer surface | [RevAddress](https://revaddress.com) |
 
@@ -236,8 +236,8 @@ If you'd rather not manage USPS OAuth credentials, rate limits, and enrollment y
 
 ## Links
 
-- [Python SDK](https://github.com/revereveal/usps-v3) — sibling public SDK for Python
-- [Node.js SDK](https://github.com/revereveal/usps-v3-node) — sibling public SDK for Node / TypeScript
+- [Python SDK](https://github.com/revereveal/revaddress-sdks/tree/main/packages/python) — sibling public SDK for Python
+- [Node.js SDK](https://github.com/revereveal/revaddress-sdks/tree/main/packages/node) — sibling public SDK for Node / TypeScript
 - [RevAddress API](https://revaddress.com) — managed USPS API with BYOK support
 - [RevAddress Docs](https://revaddress.com/docs/) — API reference and guides
 - [RevAddress Pricing](https://revaddress.com/pricing/) — current plan and packaging details

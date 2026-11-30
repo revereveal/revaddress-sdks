@@ -1,6 +1,6 @@
 {
   "name": "usps-v3",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "USPS v3 REST API client — OAuth 2.0, address validation, tracking, labels, rates. Drop-in replacement for usps-webtools (retired Jan 2026).",
   "type": "module",
   "main": "dist/index.js",
@@ -52,11 +52,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/revereveal/usps-v3-node.git"
+    "url": "git+https://github.com/revereveal/revaddress-sdks.git",
+    "directory": "packages/node"
   },
   "homepage": "https://revaddress.com/docs",
   "bugs": {
-    "url": "https://github.com/revereveal/usps-v3-node/issues"
+    "url": "https://github.com/revereveal/revaddress-sdks/issues"
   },
   "engines": {
     "node": ">=20"

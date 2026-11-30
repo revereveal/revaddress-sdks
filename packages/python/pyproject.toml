@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "usps-v3"
-version = "1.0.4"
+version = "1.0.5"
 description = "USPS v3 REST API client — OAuth 2.0, address validation, tracking, labels, rates. Drop-in replacement for usps-api (retired Jan 2026)."
 readme = "README.md"
 license = "MIT"
@@ -29,8 +29,8 @@ dependencies = ["httpx>=0.24.0"]
 [project.urls]
 Homepage = "https://revaddress.com"
 Documentation = "https://revaddress.com/docs"
-Repository = "https://github.com/revereveal/usps-v3"
-Issues = "https://github.com/revereveal/usps-v3/issues"
+Repository = "https://github.com/revereveal/revaddress-sdks"
+Issues = "https://github.com/revereveal/revaddress-sdks/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/usps_v3"]
@@ -40,3 +40,9 @@ testpaths = ["tests"]
 
 [project.optional-dependencies]
 dev = ["pytest>=7.0", "pytest-httpx>=0.21", "respx>=0.20", "ruff>=0.3"]
+
+[tool.ruff.lint]
+# Written down because ruff's default rule set grows between versions and the
+# lint job installs whichever ruff is current. These are the rules this code
+# was written against.
+select = ["E4", "E7", "E9", "F"]

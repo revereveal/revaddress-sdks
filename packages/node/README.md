@@ -19,8 +19,8 @@ USPS v3 is one delivery problem with four distinct lanes:
 
 | Need | Best lane |
 |---|---|
-| Direct Python integration | [`revereveal/usps-v3`](https://github.com/revereveal/usps-v3) |
-| Direct Node / TypeScript integration | [`revereveal/usps-v3-node`](https://github.com/revereveal/usps-v3-node) |
+| Direct Python integration | [`revaddress-sdks/packages/python`](https://github.com/revereveal/revaddress-sdks/tree/main/packages/python) |
+| Direct Node / TypeScript integration | [`revaddress-sdks/packages/node`](https://github.com/revereveal/revaddress-sdks/tree/main/packages/node) |
 | Direct PHP integration | [`revereveal/usps-v3-php`](https://github.com/revereveal/usps-v3-php) |
 | Managed OAuth, BYOK orchestration, and hosted developer surface | [RevAddress](https://revaddress.com) |
 
@@ -263,7 +263,7 @@ These are USPS's own steps: [developers.usps.com/getting-started](https://develo
 
 ## Links
 
-- [Python SDK](https://github.com/revereveal/usps-v3) — sibling public SDK for Python
+- [Python SDK](https://github.com/revereveal/revaddress-sdks/tree/main/packages/python) — sibling public SDK for Python
 - [PHP SDK](https://github.com/revereveal/usps-v3-php) — sibling public SDK for PHP
 - [RevAddress API](https://revaddress.com) — managed USPS API with BYOK support
 - [RevAddress Docs](https://revaddress.com/docs/) — API reference and guides
