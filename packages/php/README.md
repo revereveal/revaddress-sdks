@@ -232,7 +232,7 @@ If you'd rather not manage USPS OAuth credentials, rate limits, and enrollment y
 - PHP 8.0+
 - `ext-json`
 - `ext-openssl` (for HTTPS)
-- USPS Developer Portal account ([developers.usps.com](https://developers.usps.com))
+- A USPS Business Account with an app created under **My Apps** in the [USPS Customer Onboarding Portal](https://cop.usps.com/cop-navigator?wf=API&showCC=false). Its Consumer Key and Consumer Secret are the client ID and secret here ([USPS's steps](https://developers.usps.com/getting-started))
 
 ## Links
 
@@ -241,7 +241,7 @@ If you'd rather not manage USPS OAuth credentials, rate limits, and enrollment y
 - [RevAddress API](https://revaddress.com) — managed USPS API with BYOK support
 - [RevAddress Docs](https://revaddress.com/docs/) — API reference and guides
 - [RevAddress Pricing](https://revaddress.com/pricing/) — current plan and packaging details
-- [USPS v3 API Docs](https://developer.usps.com/api/81)
+- [USPS v3 API Docs](https://developers.usps.com/apis)
 - [Packagist](https://packagist.org/packages/revaddress/usps-v3-php)
 
 ## License

@@ -233,7 +233,7 @@ The `usps-webtools` and `usps-webtools-promise` npm packages target the **retire
 | XML responses | JSON responses |
 
 **Key differences:**
-- OAuth 2.0 instead of USERID — register at [developer.usps.com](https://developer.usps.com)
+- OAuth 2.0 instead of USERID — create an app under My Apps in the [USPS Customer Onboarding Portal](https://cop.usps.com/cop-navigator?wf=API&showCC=false), which needs a USPS Business Account
 - Address fields: `Address2` (street) → `streetAddress`, `Address1` (apt) → `secondaryAddress`
 - Rate limits: ~60 req/hr default (old API had no practical limit)
 - All responses are JSON (no XML parsing needed)
@@ -254,10 +254,12 @@ If you'd rather not manage USPS OAuth credentials, rate limits, and enrollment y
 
 ## USPS Developer Portal
 
-1. Register at [developer.usps.com](https://developer.usps.com)
-2. Create an application
-3. Get your Client ID and Client Secret
+1. Sign in to, or create, a USPS Business Account through the [USPS Customer Onboarding Portal](https://cop.usps.com/cop-navigator?wf=API&showCC=false). The portal sets the account up for the APIs.
+2. In the portal, select **My Apps** and create an app.
+3. Open the app. Its **Credentials** section holds the Consumer Key and Consumer Secret: they are the `clientId` and `clientSecret` here.
 4. For labels: complete COP Claims Linking for your CRID/MIDs
+
+These are USPS's own steps: [developers.usps.com/getting-started](https://developers.usps.com/getting-started). It has to be a Business Account.
 
 ## Links
 
@@ -266,7 +268,7 @@ If you'd rather not manage USPS OAuth credentials, rate limits, and enrollment y
 - [RevAddress API](https://revaddress.com) — managed USPS API with BYOK support
 - [RevAddress Docs](https://revaddress.com/docs/) — API reference and guides
 - [RevAddress Pricing](https://revaddress.com/pricing/) — current plan and packaging details
-- [USPS v3 API Docs](https://developer.usps.com/api/81)
+- [USPS v3 API Docs](https://developers.usps.com/apis)
 - [npm Package](https://www.npmjs.com/package/usps-v3)
 
 ## License

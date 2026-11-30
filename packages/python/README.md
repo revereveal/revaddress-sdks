@@ -49,7 +49,7 @@ pip install usps-v3
 ```python
 from usps_v3 import Client
 
-# Credentials from USPS Business Customer Gateway
+# Credentials from My Apps in the USPS Customer Onboarding Portal
 client = Client(client_id="your-id", client_secret="your-secret")
 # Or set USPS_CLIENT_ID and USPS_CLIENT_SECRET environment variables:
 # client = Client()
@@ -117,9 +117,11 @@ The SDK handles OAuth 2.0 token lifecycle automatically:
 
 ### Getting Credentials
 
-1. Register at [USPS Business Customer Gateway](https://gateway.usps.com)
-2. Create an application in the API developer portal
-3. Note your `client_id` and `client_secret`
+1. Sign in to, or create, a USPS Business Account through the [USPS Customer Onboarding Portal](https://cop.usps.com/cop-navigator?wf=API&showCC=false). The portal sets the account up for the APIs.
+2. In the portal, select **My Apps** and create an app.
+3. Open the app. Its **Credentials** section holds the Consumer Key and Consumer Secret: pass them as `client_id` and `client_secret`.
+
+These are USPS's own steps: [developers.usps.com/getting-started](https://developers.usps.com/getting-started). It has to be a Business Account.
 
 For label creation, you also need:
 - **CRID** (Customer Registration ID)
@@ -206,7 +208,7 @@ pytest -v
 - [PHP SDK](https://github.com/revereveal/usps-v3-php) — sibling public SDK for PHP
 - [RevAddress API](https://revaddress.com) — managed USPS API with BYOK support
 - [RevAddress Docs](https://revaddress.com/docs/) — API reference and guides
-- [USPS v3 API Docs](https://developer.usps.com/api/81)
+- [USPS v3 API Docs](https://developers.usps.com/apis)
 - [PyPI Package](https://pypi.org/project/usps-v3/)
 
 ## License
