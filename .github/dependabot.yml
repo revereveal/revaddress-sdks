@@ -1,6 +1,6 @@
 # Fleet-standard dependabot.yml (revereveal template) — revaddress-sdks monorepo.
 # Four ecosystems: one per package directory + github-actions.
-# Solo-dev calibrated: weekly (not daily), grouped, majors ignored, security independent.
+# Group weekly updates. Review action upgrades together and keep language majors out of routine updates.
 version: 2
 
 updates:
@@ -115,6 +115,3 @@ updates:
       actions:
         patterns:
           - "*"
-        update-types:
-          - "minor"
-          - "patch"
