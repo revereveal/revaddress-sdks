@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "RevAddress USPS v3 API & SDKs",
+  "description": "Python, Node.js, and PHP clients for the USPS v3 REST API and RevAddress US address standardization, rooftop geocoding, property hazard risk, districts, signed SHA-256 decision packets, HS tariff lookup, and landed cost.",
+  "folders": ["packages", "spec"],
+  "excludeFolders": ["node_modules", "dist", ".git", "vendor", "__pycache__"],
+  "rules": [
+    "Base URL for hosted RevAddress API calls is https://api.revaddress.com using the X-API-Key header.",
+    "Free API keys include 500 monthly credits for Census standardization, geocoding, districts, property risk, and decision packets; USPS DPV verification and shipping/trade endpoints require purchased prepaid credits or a paid monthly plan (https://revaddress.com/pricing/).",
+    "Full machine-readable reference lives at https://revaddress.com/llms-full.txt and https://revaddress.com/openapi.yaml.",
+    "Never state that the USPS Addresses API is free or claim CASS certification."
+  ]
+}
