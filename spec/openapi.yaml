@@ -6,14 +6,14 @@ info:
 
     **Base URL:** `https://api.revaddress.com`
 
-    **Access model:** Address validation, address extract, city/state lookup, domestic and international rates, service standards, shipping options, and locations work on the free tier. Tracking routes, labels, batch validation, pickup request access, BYOK, and other protected workflows require an `X-API-Key`. Higher-volume access is handled through account setup and licensing where required.
+    **Access model:** Every free API key includes 500 free credits per month (Census standardization, ZIP city/state lookup via Census ZCTA, address extraction, geocoding, demographics, districts, and profiles — no credit card required). Standalone prepaid Pay-As-You-Go credit blocks starting at $10 unlock USPS delivery-point verification, domestic and international rates, service standards, shipping options, locations, landed cost, and box sizing without a subscription. Monthly plans add software request allowances, BYOK credentials, batch validation, and webhooks. See https://revaddress.com/pricing/ and https://revaddress.com/openapi.yaml for the full current v1.2.0 contract.
 
     **SDKs:** [Python](https://pypi.org/project/usps-v3/) | [Node.js](https://www.npmjs.com/package/usps-v3) | [PHP](https://packagist.org/packages/revaddress/usps-v3-php)
   version: 1.1.0
   contact:
     name: RevAddress Support
-    email: james@revasser.nyc
-    url: https://revaddress.com/support
+    email: support@revaddress.com
+    url: https://revaddress.com/support/
   license:
     name: Proprietary
     url: https://revaddress.com/legal/terms
@@ -21,10 +21,6 @@ info:
 servers:
   - url: https://api.revaddress.com
     description: Production
-  - url: https://usps-api-worker.james-20a.workers.dev
-    description: Legacy (workers.dev)
-  - url: http://localhost:8787
-    description: Local development
 
 paths:
   /health:
